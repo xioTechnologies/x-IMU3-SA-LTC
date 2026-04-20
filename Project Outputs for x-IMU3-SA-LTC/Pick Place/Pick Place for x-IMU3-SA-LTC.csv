@@ -1,0 +1,27 @@
+Altium Designer Pick and Place Locations
+C:\MyFiles\x-io\Products\x-IMU3\x-IMU3-SA-LTC\Project Outputs for x-IMU3-SA-LTC\Pick Place\Pick Place for x-IMU3-SA-LTC.csv
+
+========================================================================================================================
+File Design Information:
+
+Date:       20/04/26
+Time:       09:45
+Revision:   259a26345c63d39bbc12689dea25166120dc8a44
+Variant:    No variations
+Units used: mm
+
+"Designator","Center-X(mm)","Center-Y(mm)","Layer","Rotation","Comment"
+"C1","24.5000mm","5.0000mm","TopLayer","180","1uF"
+"C2","22.5000mm","5.0000mm","TopLayer","0","10nF"
+"C3","30.0000mm","2.5000mm","TopLayer","180","1uF"
+"C4","28.5000mm","5.0000mm","TopLayer","180","1uF"
+"D1","26.3325mm","5.0000mm","TopLayer","180","NSR05F40NXT5G"
+"D2","26.0325mm","1.0000mm","TopLayer","180","NSR05F40NXT5G"
+"D3","22.0325mm","1.0000mm","TopLayer","180","NSR05F40NXT5G"
+"J1","22.5000mm","3.0000mm","BottomLayer","0","SP-3533-02"
+"J2","32.5000mm","6.0000mm","BottomLayer","225","SP-3533-02"
+"R1","23.7500mm","3.0000mm","TopLayer","90","470R"
+"R2","24.0000mm","1.0000mm","TopLayer","0","47kR"
+"R3","28.0000mm","1.0000mm","TopLayer","180","47kR"
+"R4","30.0000mm","1.0000mm","TopLayer","180","47kR"
+"U1","27.5000mm","3.0000mm","TopLayer","90","TLV7031DCK"
